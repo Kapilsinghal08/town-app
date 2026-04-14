@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Town App",
+    "slug": "town-app",
+    "plugins": [
+      "expo-asset",
+      "expo-font",
+      "expo-secure-store"
+    ]
+  }
+}
